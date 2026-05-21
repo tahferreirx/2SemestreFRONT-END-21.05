@@ -102,7 +102,6 @@ function ConsultaConquistas() {
                                     <th>Categoria</th>
                                     <th>Pontuacao</th>
                                     <th>Nivel</th>
-                                    <th>Ações</th>
                                 </tr>
                             </thead>
 
